@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ef4444"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="26" fill="url(#bg)"/>
+  <g opacity="0.18" fill="#fff">
+    <circle cx="260" cy="520" r="170"/>
+    <circle cx="980" cy="160" r="120"/>
+  </g>
+  <rect x="120" y="120" width="960" height="460" rx="22" fill="#0b1020" opacity="0.55"/>
+  <g transform="translate(170 185)" opacity="0.95">
+    <rect width="280" height="70" rx="18" fill="#111827"/>
+    <text x="24" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#ffffff">/api</text>
+  </g>
+  <g transform="translate(170 285)">
+    <rect width="860" height="44" rx="14" fill="#111827" opacity="0.9"/>
+    <circle cx="26" cy="22" r="6" fill="#22c55e"/>
+    <text x="46" y="28" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0">GET  /products</text>
+  </g>
+  <g transform="translate(170 345)">
+    <rect width="860" height="44" rx="14" fill="#111827" opacity="0.85"/>
+    <circle cx="26" cy="22" r="6" fill="#f59e0b"/>
+    <text x="46" y="28" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0">POST /orders</text>
+  </g>
+  <g transform="translate(170 405)">
+    <rect width="860" height="44" rx="14" fill="#111827" opacity="0.8"/>
+    <circle cx="26" cy="22" r="6" fill="#60a5fa"/>
+    <text x="46" y="28" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0">POST /auth/login</text>
+  </g>
+  <g transform="translate(170 470)">
+    <rect width="260" height="64" rx="18" fill="#ef4444" opacity="0.95"/>
+    <text x="28" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#ffffff">Laravel API</text>
+  </g>
+  <text x="160" y="620" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#ffffff" opacity="0.95">E-commerce API</text>
+  <text x="160" y="652" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#ffffff" opacity="0.8">Laravel " PHP " MySQL</text>
+</svg>
+
